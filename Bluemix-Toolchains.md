@@ -87,11 +87,11 @@ There is a ton of documentation on setting up an "active deployment" or zero-dow
       #!/bin/bash
       export TEST_RESULT_FOR_AD=1
 
-      ENDPOINT="https://${ROUTE_HOSTNAME}.${ROUTE_DOMAIN}/api/query"
+      ENDPOINT="https://${ROUTE_HOSTNAME}.${ROUTE_DOMAIN}/"
 
-      echo "Testing endpoint: ${ENDPOINT} with POST"
+      echo "Testing endpoint: ${ENDPOINT} with GET"
 
-      HTTP_RESPONSE=$(curl -k -I -X POST -sL "${ENDPOINT}")
+      HTTP_RESPONSE=$(curl -k -I -sL "${ENDPOINT}")
 
       echo "$HTTP_RESPONSE"
 
