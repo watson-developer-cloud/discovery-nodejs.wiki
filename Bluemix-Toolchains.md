@@ -1,6 +1,3 @@
-
-# Bluemix Toolchains
-
 Used to support Continuous Delivery models within Bluemix. Find out more information at [Toolchains](https://console.ng.bluemix.net/devops/toolchains)
 
 ## Setup
@@ -114,3 +111,7 @@ There is a ton of documentation on setting up an "active deployment" or zero-dow
    - `TEST_RESULT_FOR_AD` - leave this blank as it will be exported from the "Test" job
    - `ROUTE_HOSTNAME` - the route you wish to do Red-Black deployment with. if no application with the same name pattern as your application is specified, nothing special happens with this deploy. otherwise it will use the rampup and rampdown time with this specified route to switch the traffic
    - `ROUTE_DOMAIN` - should just be `mybluemix.net` unless you are on a different domain (like `stage1.mybluemix.net`)
+
+## Try it out
+
+Once you save everything, you should be able to manually trigger the "Build" stage or publish a push event on the linked github repo branch that was specified in the "Build Stage". The benefits of this approach is that it removes all the deployment woes and provides a nice zero-downtime approach to releasing code.
