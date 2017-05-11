@@ -2,7 +2,7 @@ Used to support Continuous Delivery models within Bluemix. Find out more informa
 
 ## Setup
 
-There are many ways to get started, follow any of the desired approaches at [working with toolchains](https://console.stage1.bluemix.net/docs/services/ContinuousDelivery/toolchains_working.html)
+There are many ways to get started, follow any of the desired approaches at [working with toolchains](https://console.ng.bluemix.net/docs/services/ContinuousDelivery/toolchains_working.html)
 
 To start from scratch, make sure to pick "Build your own toolchain" from the Services -> Devops -> Toolchain and name it whatever you want.
 
